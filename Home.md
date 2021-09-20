@@ -1,7 +1,15 @@
+# Welcome to Square 4 Us Wiki 🌞
+
 ## Team Square4Us - SSAFY 5기 공통 프로젝트
 
 - 'Square 4 Us' 프로젝트는 미디어 통신 기술인 WebRTC를 활용한 Vue.js, Spring Boot 기반 프로젝트 입니다.
 - 온라인 화상 스터디 플랫폼을 제공하여 스터디를 생성, 운영, 활동할 수 있습니다.
+
+<br>
+
+## 협업 전략
+
+- [Git Flow 및 Commit Convention](https://github.com/483759/Square4Us/wiki/Git-Flow-%EB%B0%8F-Convention)
 
 <br>
 
