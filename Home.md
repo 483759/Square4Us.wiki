@@ -13,6 +13,12 @@
 
 <br>
 
+## 프로젝트 산출물
+
+- [프로젝트 산출물](https://github.com/483759/Square4Us/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%82%B0%EC%B6%9C%EB%AC%BC)
+
+<br>
+
 ## WebRTC
 
 - [Openvidu 구축 과정](https://github.com/483759/Square4Us/wiki/Openvidu-%EA%B5%AC%EC%B6%95-%EA%B3%BC%EC%A0%95)
